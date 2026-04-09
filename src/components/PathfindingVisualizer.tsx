@@ -612,7 +612,7 @@ const PathfindingVisualizer = () => {
           {algorithm === 'astar' && "A* uses a heuristic to guide the search towards the goal, making it more efficient than BFS. Guarantees the shortest path. Uses Manhattan distance heuristic. Time Complexity: O(E), Space: O(E)"}
         </p>
         <p className="text-gray-500 text-xs mt-2">
-          💡 Click and drag to draw walls. Use the dropdown to change draw mode to move start/end points. Select maze difficulty (Easy/Medium/Hard) and click "Generate Maze" to create a random maze! Easy has more open space, Hard has more walls and complexity.
+          Click and drag to draw walls. Use the dropdown to change draw mode to move start/end points. Select maze difficulty (Easy/Medium/Hard) and click "Generate Maze" to create a random maze! Easy has more open space, Hard has more walls and complexity.
         </p>
       </div>
     </div>
